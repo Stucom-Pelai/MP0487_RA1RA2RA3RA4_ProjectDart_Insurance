@@ -1,6 +1,8 @@
 # InsureFlow - Insurance Management System
 <img width="494" height="330" alt="image" src="https://github.com/user-attachments/assets/ff78e650-a5fe-475e-8641-5f3c52244f74" />
 
+
+
 A command-line insurance management application built with Dart. This application demonstrates interactive CLI development, collection management, policy/claim handling, and test-driven development practices for the insurance domain.
 
 ## Project Focus
